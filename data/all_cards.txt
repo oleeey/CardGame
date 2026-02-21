@@ -1,0 +1,55 @@
+Mana Cost;ID;Name;Base Traits;Base Attack;Base Health
+CREATURE
+1;AGRAT;Angry Rat;Haste;1;1
+1;CADET;Cadet;-;2;1
+1;FARMR;Farmer;Haste;1;2
+1;SQIRL;Squirrel Soldier;First Strike;1;1
+2;FSHLD;Floating Shield;-;0;8
+2;NITMR;Nightmare;Haste,Temporary;5;1
+2;SOLDR;Soldier;-;3;4
+2;SNAKE;Snake;Venomous;2;1
+2;HWOLF;Hungry Wolf;Brutal;3;2
+2;ZOMBI;Zombie;Undying;2;2
+3;ASASN;Assassin;First Strike;5;2
+3;CVLRY;Cavalry;Haste;4;4
+3;GLDTR;Gladiator;Challenger;5;3
+3;KNGHT;Knight;Haste;4;6
+3;VAMPS;Vampire Soldier;Lifesteal;4;3
+4;ALCHM;Alchemist;Venomous;4;6
+4;TUTOR;Evil Tutor;Challenger,Lifesteal;5;4
+4;TURTL;Giant Turtle;-;3;11
+4;NINJA;Ninja;First Strike,Haste;6;4
+5;GUARD;Eternal Guardian;Haste,Undying;5;5
+5;RAPTR;Raptor;Brutal,First Strike;7;4
+5;WRLCK;Warlock;Lifesteal,Venomous;4;7
+6;GOLEM;Golem;Regenerate;5;12
+6;HYDRA;Hydra;Regenerate,Undying;7;6
+6;KINGV;King V;Challenger,Haste;6;11
+7;LLICH;Likeable Lich;Lifesteal,Undying;9;6
+7;T_REX;T-Rex;Brutal;13;9
+7;VAMPL;Vampire Lord;Challenger,Lifesteal;10;7
+8;ANGEL;Angel;Haste;9;14
+8;DRAGN;Dragon;Brutal,Challenger;13;10
+8;SLAYR;Slayer;First Strike,Haste;15;6
+9;D_GOD;Demi-God;Regenerate,Undying;15;15
+9;DEVIL;Devil;Brutal,First Strike;16;7
+SPELL
+SPELLS_GENERAL
+3;BTLCY;Battle Cry;All of the player's own creatures on the board gain the Haste and Temporary traits, and their current attack is increased by 3.
+4;METOR;Meteor;All creatures on the board take 3 damage.
+5;FIRBL;Fireball;All enemy creatures on the board take 2 damage.
+SPELLS_TARGET
+x;CLONE;Clone;A newly created creature of the same type as the target creature enters the board in the player's first empty Field Zone slot. The new creature's current attack, current health and current traits are set to the target creature's values, and it gains the Haste and Temporary traits. This spell's mana cost is equal to half the target creature's mana cost (rounded up).
+x;CURSE;Death Curse;The target creature gains the Temporary trait. This spell's mana cost is equal to the target creature's mana cost plus 1.
+1;SHOCK;Shock;The target creature's current health is reduced by 1.
+2;MOBLZ;Mobilize;The target creature gains the Haste trait and its current attack is increased by 1.
+2;RRUSH;Rapid Rush;The target creature gains the First Strike and Temporary traits and its current attack is increased by 2.
+2;SHILD;Shield;The target creature's current health is increased by 2.
+3;AMPUT;Amputate;The target creature's first trait in alphabetical order is removed.
+3;FINAL;Final Act;The target creature gains the Brutal, Haste and Temporary traits, and its current attack is increased by 3.
+3;LYLTY;Loyalty;The target creature gains the Haste trait and its current health is increased by 1.
+4;ZMBFY;Zombify;The target creature gains the Venomous and Undying traits.
+5;BLOOD;Bloodlust;The target creature gains the Brutal and Lifesteal traits, but its current health is reduced to half its previous value (rounded up).
+SPELLS_GRAVEYARD
+X;MEMRY;Heroic Memory;This spell moves a creature from the player's graveyard into their first empty Field Zone slot. It gains the Haste and Temporary traits. This spell's mana cost is equal to half the moved creature's mana cost (rounded up).
+2;REVIV;Revive;This spell moves a creature from the player's graveyard into their hand.
